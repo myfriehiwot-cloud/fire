@@ -1,0 +1,190 @@
+/* ===========================
+   General Styles
+=========================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #1e90ff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   Container
+=========================== */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* ===========================
+   Headings
+=========================== */
+h1, h2, h3 {
+    color: #1e90ff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ===========================
+   Forms
+=========================== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #1e90ff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(30,144,255,0.5);
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: #1e90ff;
+    color: #f5eff5;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #9138b4;
+}
+
+/* ===========================
+   Messages
+=========================== */
+.error {
+    color: #ff4d4f;
+    background: #ffe5e5;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.success, .info {
+    color: #155724;
+    background: #2aaf35;
+    padding: 10px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* ===========================
+   Tables
+=========================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #d4b8ce;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #1e90ff;
+    color: #fff;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: #f1faff;
+}
+
+/* ===========================
+   Navigation / Dashboard Links
+=========================== */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+nav ul li a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background: #1e90ff;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background: #0d6efd;
+}
+
+/* ===========================
+   Logout Link
+=========================== */
+a.logout {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #8c3a9c;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a.logout:hover {
+    background: #d9363e;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+        margin: 20px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    input, select, button {
+        font-size: 14px;
+    }
+}
